@@ -1,0 +1,51 @@
+#  Banking System (Java)
+
+A simple console-based banking system built using **Java** to perform basic banking operations.
+
+---
+
+##  Features
+
+* Create account
+*  Deposit money
+*  Withdraw money
+*  Check balance
+*  Menu-driven program
+
+---
+
+## Tech Stack
+
+* Java
+
+
+##  Project Structure
+
+```
+banking-system-java/
+│── BankingSystem.java
+
+```
+
+##  How to Run
+
+1. Compile:
+
+```
+javac BankingSystem.java
+```
+
+2. Run:
+
+```
+java BankingSystem
+```
+##  Connect With Me
+
+*  GitHub: https://github.com/reinachaturvedi09-lgtm
+
+
+##  Author
+
+Reina Chaturvedi
+
